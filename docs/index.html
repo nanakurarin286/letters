@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letters - an OpenUI renderer for the mail</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="outside">
+<div class="sheet">
+  <div class="airmail" aria-hidden="true"></div>
+  <header>
+    <div class="masthead">Letters &middot; an OpenUI renderer</div>
+    <div class="postmark" aria-hidden="true">Letters<br>&middot;<br>OpenUI<br>&middot;<br>By Post</div>
+  </header>
+  <h1>Burn the chat.</h1>
+  <p class="subtitle">Ask anything. The answer arrives as a letter.</p>
+  <hr>
+  <div id="chat" class="chat"></div>
+  <div class="prompt-wrap">
+    <label for="prompt">Your question</label>
+    <textarea id="prompt" placeholder="e.g. Plan a weekend in Tokyo under 2,000 yen..."></textarea>
+  </div>
+  <div class="actions">
+    <button class="send" id="send">Send &amp; burn</button>
+    <button class="send ghost" id="reset">Clear</button>
+  </div>
+  <div id="letter-wrap" class="letter-wrap" hidden>
+    <div class="airmail" aria-hidden="true"></div>
+    <iframe id="letter-frame" class="letter-frame" title="the letter"></iframe>
+  </div>
+  <div class="foot">
+    <div class="seal">L</div>
+    <p>Letters &middot; an OpenUI renderer for the mail &middot; printed, not chatted</p>
+  </div>
+</div>
+</div>
+<canvas id="flame-canvas" hidden></canvas>
+<script src="vendor/letters.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
